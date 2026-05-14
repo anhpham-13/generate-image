@@ -1,0 +1,9 @@
+# Browser session profiles — contain login cookies, never commit these
+profiles/
+
+# Build output
+dist/
+node_modules/
+
+# Local env
+.env
